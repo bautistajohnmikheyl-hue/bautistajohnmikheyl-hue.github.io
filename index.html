@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>John Mikheyl Bautista | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">JMB</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;gap:0.8rem;align-items:center;">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-text">BAUTISTA</div>
+    <div class="hero-tag">&lt; IT Undergraduate /&gt;</div>
+    <h1 class="hero-name">John Mikheyl<br><span>Bautista</span></h1>
+    <p class="hero-tagline">Welcome to my world — where logic meets creativity.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      SCROLL
+    </div>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <div class="section-inner">
+      <div class="section-label">01 — About</div>
+      <h2 class="section-title">Profile</h2>
+      <div class="section-line"></div>
+      <div class="profile-grid reveal">
+        <div class="profile-avatar-wrap">
+          <div class="avatar-ring">
+            <img src="profile.jpg" alt="John Mikheyl Bautista" class="avatar-photo"/>
+          </div>
+        </div>
+        <div class="profile-info">
+          <p>Hi! I'm <strong>John Mikheyl A. Bautista</strong>, an IT undergraduate at STI Tanay, currently in my 3rd year taking up Bachelor of Science in Information Technology.</p>
+          <p>I'm passionate about technology, problem-solving, and building practical solutions. Whether it's writing code, exploring cybersecurity concepts, or designing logical systems — I'm always eager to learn and create.</p>
+          <p>Welcome to my world. Let's build something great.</p>
+          <div class="info-chips">
+            <span class="chip accent">BSIT</span>
+            <span class="chip">STI Tanay</span>
+            <span class="chip">3rd Year</span>
+            <span class="chip">Calabarzon, PH</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-label">02 — Expertise</div>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML</div>
+          <div class="skill-desc">Crafting structured, semantic web pages and interfaces from the ground up.</div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:80%"></div></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="skill-desc">Scripting, logic building, and solving computational problems with Python.</div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:70%"></div></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🔒</div>
+          <div class="skill-name">Cybersecurity</div>
+          <div class="skill-desc">Foundational knowledge of network security, firewalls, and logic-based defense systems.</div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:65%"></div></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🧩</div>
+          <div class="skill-name">Problem Solving</div>
+          <div class="skill-desc">Logical thinking and analytical approach to breaking down complex IT challenges.</div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-label">03 — Work</div>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line"></div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-tag">Capstone Project</div>
+          <div class="project-title">Firewall Logic Puzzle</div>
+          <div class="project-desc">A capstone project that merges cybersecurity concepts with puzzle-based interaction. Designed to challenge users with firewall rule logic in a gamified environment, reinforcing network security fundamentals.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Logic Design</span>
+            <span class="tech-tag">Cybersecurity</span>
+          </div>
+        </div>
+        <div class="project-card reveal" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-style:dashed;opacity:0.6;">
+          <div style="font-size:2.5rem;margin-bottom:1rem;">➕</div>
+          <div class="project-title" style="font-size:1.3rem;">More Coming Soon</div>
+          <div class="project-desc">Currently working on new projects. Check back soon!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-inner">
+      <div class="section-label">04 — Background</div>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <div class="edu-school">STI College Tanay</div>
+          <div class="edu-course">Bachelor of Science in Information Technology</div>
+          <div class="edu-year">📅 Currently — 3rd Year Student</div>
+          <div class="edu-badge">🟢 Active</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label">05 — Say Hello</div>
+      <h2 class="section-title">Contact</h2>
+      <div class="section-line"></div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="contact-intro">Have a project in mind, a collaboration idea, or just want to connect? Feel free to reach out — I'm always open to new opportunities and conversations.</p>
+          <div class="contact-items">
+            <a href="mailto:bautistajohnmikheyl@gmail.com" class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div>
+                <div class="contact-item-label">EMAIL</div>
+                <div class="contact-item-value">bautistajohnmikheyl@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://github.com/bautistajohnmikheyl" target="_blank" class="contact-item">
+              <div class="contact-item-icon">🐙</div>
+              <div>
+                <div class="contact-item-label">GITHUB</div>
+                <div class="contact-item-value">github.com/bautistajohnmikheyl</div>
+              </div>
+            </a>
+            <div class="contact-item" style="cursor:default;">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">LOCATION</div>
+                <div class="contact-item-value">Tanay, Rizal — Philippines</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form reveal">
+          <div class="form-field">
+            <label class="form-label">YOUR NAME</label>
+            <input type="text" class="form-input" placeholder="e.g. Maria Santos" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">EMAIL ADDRESS</label>
+            <input type="email" class="form-input" placeholder="you@example.com" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">MESSAGE</label>
+            <textarea class="form-textarea" placeholder="What's on your mind?"></textarea>
+          </div>
+          <button class="form-btn">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">JOHN MIKHEYL BAUTISTA</div>
+    <p class="footer-copy">© 2025 John Mikheyl A. Bautista · Built with ❤️ and code</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
